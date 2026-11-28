@@ -1,6 +1,6 @@
 # Serving a Website on an Azure VM with Nginx
 
-> Work in progress. Last modified: 23/11/2026
+> Last modified: 23/11/2026
 
 A practice project: hosting a small type-the-words browser game on an Ubuntu
 VM, served by Nginx over HTTPS with a DuckDNS domain.
