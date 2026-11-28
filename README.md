@@ -13,13 +13,6 @@ VM, served by Nginx over HTTPS with a DuckDNS domain.
 - Free subdomain from DuckDNS
 - Azure inbound rules for SSH, HTTP and HTTPS
 
-## First attempt: WSL (local)
-
-I installed Nginx on WSL Ubuntu, set the site root, configured the firewall
-and verified the site worked on my computer. It never loaded on my phone,
-even on the same network and with the firewall off, so I moved the project to
-a cloud VM.
-
 ## Setup on Azure
 
 ### 1. Create the VM
